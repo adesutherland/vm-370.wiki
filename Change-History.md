@@ -1,0 +1,18 @@
+# VM/370 Docker Container - Changelog
+
+### 1.4
+    1.4.6 - Updated GCCLIB to Version 0.7.4 (VM/370 DASD) 
+    1.4.5 - Fix EPLIST Mod
+    1.4.4 - Updated GCCLIB to Version 0.7.3 (VM/370 DASD)
+          - Updated BREXX to Version 0.9.1 (VM/370 DASD)
+    1.4.3 - Updated GCCLIB to Version 0.7.2 (VM/370 DASD)
+    1.4.2 - Updated BREXX to Version 2.1.9 (VM/370 DASD)
+    1.4.1 - Updated YATA to Version 1.2.0 (Container & VM/370 DASD)
+    1.4.0 - Updated GCCLIB to Version 0.7.1 (VM/370 DASD)
+
+### 1.3
+    1.3.8 - Updated YATA to Version 1.1.3 (Container & VM/370 DASD)
+    1.3.7 - Updated YATA to Version 1.1.2 (Container & VM/370 DASD)
+    1.3.6 - Added YATA Version 1.1.1 on Container and VM/370 System Drive
+    1.3.5 - Updated to HercControl 1.1.0 (Six Pack 1.3. Beta 3 DASD contents)
+    1.3.4 - Initial Version (Six Pack 1.3. Beta 3 DASD contents)
