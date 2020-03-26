@@ -1,4 +1,4 @@
-Fast Start# 
+# Fast Start
 
 You need docker desktop (or run it on a cloud provider's infrastructure).
 
