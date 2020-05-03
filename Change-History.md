@@ -1,6 +1,9 @@
 # VM/370 Docker Container - Changelog
 
 ### 1.4
+    1.4.9 - Updated GCCLIB to Version 0.7.7 (VM/370 DASD)
+    1.4.8 - Updated BREXX to Version 0.9.2 (VM/370 DASD)
+    1.4.7 - Updated GCCLIB to Version 0.7.5 (VM/370 DASD)
     1.4.6 - Updated GCCLIB to Version 0.7.4 (VM/370 DASD) 
     1.4.5 - Fix EPLIST Mod
     1.4.4 - Updated GCCLIB to Version 0.7.3 (VM/370 DASD)
