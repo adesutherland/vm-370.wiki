@@ -3,6 +3,11 @@
 - develop - Main development branch. Trivial changes done here, or squash commits from a feature branch
 - feature/fnnnn - Feature Branches - where development happens
 
+# Release Types and Tags
+- **Full** e.g. v1.4.5 (also docker tagged _latest_ - current release)
+- **Test** e.g. v1.4.5.test (also docker tagged _test_ - current test release)
+- **Builder** e.g. v1.4.5.builder (also docker tagged _builder_ - current build release). For using GCCLIB for downstream builds.
+
 # History
 Release history should be added to file changelog.txt as well as to the Release History Wiki Page
 
@@ -49,9 +54,11 @@ TBC -  Currently we do not use pull requests (but we should)
     git merge develop
     git push
 
-## 8. Tag a release
+## 8. Tag to create a release (this also creates an image in DockerHub)
     git tag v1.x.y
     git push origin v1.x.y
+
+Publish the created draft release in the GitHub web console, and tag image in DockerHub (see next).
 
 ## 9. Docker Tagging (builder, test and latest)
     docker pull adriansutherland/vm370:1.x.y
