@@ -52,3 +52,11 @@ TBC -  Currently we do not use pull requests (but we should)
 ## 8. Tag a release
     git tag v1.x.y
     git push origin v1.x.y
+
+## 9. Docker Tagging (builder, test and latest)
+    docker pull adriansutherland/vm370:1.x.y
+    docker tag adriansutherland/vm370:1.x.y adriansutherland/vm370:builder
+    docker push adriansutherland/vm370:builder
+
+
+    
