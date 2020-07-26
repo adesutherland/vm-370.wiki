@@ -1,25 +1,47 @@
 # VM/370 Docker Container - Changelog
 
 ### 1.4
-    1.4.14 - Updated BREXX to Version 0.9.4 (VM/370 DASD)
-    1.4.13 - Updated GCCLIB to Version 0.7.10 (VM/370 DASD)
-    1.4.12 - HRC400DS (HI/TS/TE Immediates) (VM/370 DASD)
-             Refactored build scripts for mods
-    1.4.11 - Updated GCCLIB to Version 0.7.9 (VM/370 DASD)
-             Updated BREXX to Version 0.9.3 (VM/370 DASD)
-    1.4.10 - Updated GCCLIB to Version 0.7.8 (VM/370 DASD)
-    1.4.9 - Updated GCCLIB to Version 0.7.7 (VM/370 DASD)
-    1.4.8 - Updated BREXX to Version 0.9.2 (VM/370 DASD)
-    1.4.7 - Updated GCCLIB to Version 0.7.5 (VM/370 DASD)
-    1.4.6 - Updated GCCLIB to Version 0.7.4 (VM/370 DASD) 
-    1.4.5 - Fix EPLIST Mod
-    1.4.4 - Updated GCCLIB to Version 0.7.3 (VM/370 DASD)
-          - Updated BREXX to Version 0.9.1 (VM/370 DASD)
-    1.4.3 - Updated GCCLIB to Version 0.7.2 (VM/370 DASD)
-    1.4.2 - Updated BREXX to Version 2.1.9 (VM/370 DASD)
-    1.4.1 - Updated YATA to Version 1.2.0 (Container & VM/370 DASD)
-    1.4.0 - Updated GCCLIB to Version 0.7.1 (VM/370 DASD)
-
+```
+1.4.20 - Updated GCCLIB to Version 0.7.16 (VM/370 DASD)
+         (Makes EXEC Fixed format - workaround)
+1.4.19 - Known defect with sysprof exec (undiagnosed), fixed by:
+           COPY SYSPROF EXEC S = = A (RECFM F LRECL 80
+       - Updated GCCLIB to Version 0.7.15 (VM/370 DASD)
+       - Updated BREXX to Version 0.9.6 (VM/370 DASD)
+       - Updated YATA to Version 1.2.3 (Container & VM/370 DASD)
+       - Changed Docker Build to just auto make the version
+         tagged image. This can be retagged latest/test/builder as
+         appropriate. Simplifies complex deployment workflow.
+       - Added dos2unix so build on windows is more robust!
+1.4.18 - Updated GCCLIB to Version 0.7.14 (VM/370 DASD)
+       - No BREXX (to facilitate incompatable build)
+       - Updated YATA to Version 1.2.1 (Container & VM/370 DASD)
+       - MOD HRC402DS (REXX REDIRECT) (VM/370 DASD)
+1.4.17 - Updated GCCLIB to Version 0.7.13 (VM/370 DASD)
+       - No BREXX (to facilitate incompatable build)
+1.4.16 - Updated GCCLIB to Version 0.7.12 (VM/370 DASD)
+       - No BREXX (to facilitate incompatable build)
+1.4.15 - Updated GCCLIB to Version 0.7.11 (VM/370 DASD)
+       - No BREXX (to facilitate incompatable build)
+1.4.14 - Updated BREXX to Version 0.9.4 (VM/370 DASD)
+1.4.13 - Updated GCCLIB to Version 0.7.10 (VM/370 DASD)
+1.4.12 - HRC400DS (HI/TS/TE Immediates) (VM/370 DASD)
+         Refactored build scripts for mods
+1.4.11 - Updated GCCLIB to Version 0.7.9 (VM/370 DASD)
+         Updated BREXX to Version 0.9.3 (VM/370 DASD)
+1.4.10 - Updated GCCLIB to Version 0.7.8 (VM/370 DASD)
+1.4.9 - Updated GCCLIB to Version 0.7.7 (VM/370 DASD)
+1.4.8 - Updated BREXX to Version 0.9.2 (VM/370 DASD)
+1.4.7 - Updated GCCLIB to Version 0.7.5 (VM/370 DASD)
+1.4.6 - Updated GCCLIB to Version 0.7.4 (VM/370 DASD) 
+1.4.5 - Fix EPLIST Mod
+1.4.4 - Updated GCCLIB to Version 0.7.3 (VM/370 DASD)
+      - Updated BREXX to Version 0.9.1 (VM/370 DASD)
+1.4.3 - Updated GCCLIB to Version 0.7.2 (VM/370 DASD)
+1.4.2 - Updated BREXX to Version 2.1.9 (VM/370 DASD)
+1.4.1 - Updated YATA to Version 1.2.0 (Container & VM/370 DASD)
+1.4.0 - Updated GCCLIB to Version 0.7.1 (VM/370 DASD)
+```
 ### 1.3
     1.3.8 - Updated YATA to Version 1.1.3 (Container & VM/370 DASD)
     1.3.7 - Updated YATA to Version 1.1.2 (Container & VM/370 DASD)
