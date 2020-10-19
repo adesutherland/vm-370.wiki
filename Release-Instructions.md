@@ -65,5 +65,16 @@ Publish the created draft release in the GitHub web console, and tag image in Do
     docker tag adriansutherland/vm370:1.x.y adriansutherland/vm370:builder
     docker push adriansutherland/vm370:builder
 
+## 10. Upload Image to Google Cloud
+
+GCLOUD SDK needs to be installed, then linked to Docker Desktop: 
+
+    gcloud auth configure-docker
+
+
+Then you can push image to Google
+
+    docker tag adriansutherland/vm370:test gcr.io/utility-ridge-243715/vm370:test
+    docker push gcr.io/utility-ridge-243715/vm370:test
 
     
